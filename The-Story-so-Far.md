@@ -1,4 +1,7 @@
-Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 [analogues](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/daaa5dd1-9f31-4e8a-b529-bc9e25aa2249) of the original hit and purchased them from Molport. 
+Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues of the original hit and purchased them from Molport as following:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/a7714575-8ddc-4fd1-8c9b-266b5f09a7db)
+
 
 Hadia re-synthesized the original hit and two analogs which were sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/13933003/SARS_Final-Shipped.products.to.UNC.xlsx)
 
