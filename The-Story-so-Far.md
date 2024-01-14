@@ -1,7 +1,6 @@
-Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 [analogues](
-![image](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/daaa5dd1-9f31-4e8a-b529-bc9e25aa2249)
-)
-of the original hit and purchased them from Molport. Hadia re-synthesized the original hit and two analogs which were sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/13933003/SARS_Final-Shipped.products.to.UNC.xlsx)
+Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 [analogues](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/daaa5dd1-9f31-4e8a-b529-bc9e25aa2249) of the original hit and purchased them from Molport. 
+
+Hadia re-synthesized the original hit and two analogs which were sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/13933003/SARS_Final-Shipped.products.to.UNC.xlsx)
 
 
 Here are the 10 purchased and 3 synthetic compounds (including the re-synthetic original hit) were shipped to the UNC to test their activity _vis_ SARS-CoV-2 RdRp by Jim Sacchettini:
