@@ -1,4 +1,5 @@
-The hit from which this project started (below) was identified by Jim Sacchettini HTS screening of 125k from diverse sets in 2023.
-This hit has showed an inhibitor activity (IC50=6.06 µM) against SARS-CoV-2 RdRp by HTS and confirmed as active in the orthogonal gel-based assay.
+The hit from which this project started (below) was identified in 2023 by Prof Jim Sacchettini via a high throughput screen of 125K compounds in an internal library.
+
+This hit showed inhibitory activity (IC50 6.06 µM) against SARS-CoV-2 RdRp and was confirmed as active in as orthogonal gel-based assay.
 
 <a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/blob/main/RdRp%20Initial%20Hit.png?raw=true" align="centre" height="150" ></a>
