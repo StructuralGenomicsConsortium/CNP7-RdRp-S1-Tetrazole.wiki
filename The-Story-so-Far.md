@@ -1,9 +1,8 @@
-Dr. Hadia Almahli (Research fellow) in Prof. Matthew Todd's lab at University College London (UCL) selected 10 analogues of the original hit and purchased them from Molport as following:
+- The original hit RA-0010017-01 identified by the HTS of Prof Jim Sacchettini.
+- Hadia purchased 10 analogues of the original hit purchased from Molport and synthesized 3 analogues including the original hit RA-0010017-02.
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/a7714575-8ddc-4fd1-8c9b-266b5f09a7db)
-
-
-Hadia re-synthesized the original hit and two analogs which were sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/13933003/SARS_Final-Shipped.products.to.UNC.xlsx)
+- Hadia re-synthesized the original hit and two analogs which were sent with purchased analogues to the University of North Carolina at Chapel Hill (UNC) for testing their activity. You can find the spreadsheet [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/13933003/SARS_Final-Shipped.products.to.UNC.xlsx)
 
 
 Here are the 10 purchased and 3 synthetic compounds (including the re-synthetic original hit) were shipped to the UNC to test their activity _vis_ SARS-CoV-2 RdRp by Jim Sacchettini:
