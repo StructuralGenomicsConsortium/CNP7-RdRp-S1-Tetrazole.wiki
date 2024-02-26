@@ -15,7 +15,7 @@
 [CLND Solubility Results_20230928 UNC_Analiza Solubility Sample Submission Form_Hadia.xlsx](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/12883200/CLND.Solubility.Results_20230928.UNC_Analiza.Solubility.Sample.Submission.Form_Hadia.xlsx)
 [PAMPA Results_20230928 Analiza Sample Submission_UNC_ADME_Hadia.xlsx](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/12883203/PAMPA.Results_20230928.Analiza.Sample.Submission_UNC_ADME_Hadia.xlsx)
 
--We have recently received the reproducible IC50 assay for the purchased analogues, the great news that RA-0002723-01 showed promising activity IC50= 14 Micromolar. [See here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/26866477-9824-4b60-990c-6b76506a374e).
+-The reproducible IC50 assay: RA-0002723-01 showed promising activity IC50= 14 Micromolar. [See here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/26866477-9824-4b60-990c-6b76506a374e).
 **These results encourage us to look for more polar analogues of RA-0002723-01 to improve its solubility and hopefully its activity and  selectivity.**
 **RA-0002723-01 was sent for solubility data but we still have not received the data yet and the compound will be sent for aggregation assay in January 2024.**
 
