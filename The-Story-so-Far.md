@@ -17,7 +17,7 @@
 
 -The reproducible IC50 assay: RA-0002723-01 showed promising activity IC50= 14 Micromolar. [See here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/26866477-9824-4b60-990c-6b76506a374e).
 **These results encouraged us to purchase [more polar analogues of RA-0002723-01](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/3) to improve its solubility and hopefully its activity and  selectivity.** 
-**RA-0002723-01 was sent for solubility data but we still have not received the data yet and the compound will be sent for aggregation assay in January 2024.**
+
 
 
 
