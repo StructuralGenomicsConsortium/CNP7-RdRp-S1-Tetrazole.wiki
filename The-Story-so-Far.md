@@ -20,3 +20,5 @@
 **RA-0002723-01 was sent for solubility data but we still have not received the data yet and the compound will be sent for aggregation assay in January 2024.**
 
 
+
+
