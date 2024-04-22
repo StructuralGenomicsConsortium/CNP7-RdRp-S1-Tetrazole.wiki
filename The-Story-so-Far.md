@@ -16,7 +16,7 @@
 [PAMPA Results_20230928 Analiza Sample Submission_UNC_ADME_Hadia.xlsx](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/files/12883203/PAMPA.Results_20230928.Analiza.Sample.Submission_UNC_ADME_Hadia.xlsx)
 
 -The reproducible IC50 assay: RA-0002723-01 showed promising activity IC50= 14 Micromolar. [See here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/26866477-9824-4b60-990c-6b76506a374e).
-**These results encouraged us to purchase [more polar analogues of RA-0002723-01](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/3) to improve its solubility and hopefully its activity and  selectivity.** 
+**These results encouraged us to purchase [more polar analogues of RA-0002723-01](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/3) to improve its solubility and hopefully its activity and  selectivity.** However, the newly selected analogues did not show neither increased potency or solubility that's why we decided to hold on this project now and we are encouraging other scientists/ collaborator to work on this series in order to get analogues with better solubility as well as potency.
 
 
 
