@@ -18,7 +18,7 @@
 -The reproducible IC50 assay: RA-0002723-01 showed promising activity IC50= 14 Micromolar. [See here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/assets/133207721/26866477-9824-4b60-990c-6b76506a374e).
 **These results encouraged us to purchase [more polar analogues of RA-0002723-01](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/3) to improve its solubility and hopefully its activity and  selectivity.** However, the newly selected analogues [did not show neither increased potency or solubility](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/3) that's why we decided to [hold on this project now](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/1) and we are encouraging other scientists/ collaborator to work on this series in order to get analogues with better solubility as well as potency.
 
-Recently, we expressed our interest in testing the RA-0002723-01 analogues vis DENV RdRp, see [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/4#issue-2346413340) 
+Recently, we expressed our interest in testing the RA-0002723-01 analogues vis DENV RdRp, see [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/4#issue-2346413340), however due to the reasons explained [here](https://github.com/StructuralGenomicsConsortium/CNP7-RdRp-S1-Tetrazole/issues/4#issuecomment-2182512571) we decided to  deprioritize this series.
 
 
 
